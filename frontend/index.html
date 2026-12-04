@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8fafc">
+    <meta name="description" content="Painel de gestão da operação DeliveryPro">
+    <title>DeliveryPro · Operações</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="#/" aria-label="DeliveryPro — início">
+        <span class="brand-mark">D</span>
+        <span class="brand-word">delivery<strong>pro</strong><small>OPERAÇÕES</small></span>
+      </a>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav id="nav" aria-label="Navegação principal"></nav>
+      <div class="sidebar-bottom">
+        <span class="help-icon">?</span>
+        <div><strong>Precisa de ajuda?</strong><small>Consulte a documentação da API.</small></div>
+        <a href="http://localhost:8000/docs" target="_blank" rel="noreferrer">Abrir Swagger ↗</a>
+        <div class="connection"><i></i><span>API <b id="api-state">Conectando…</b></span></div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><span>›</span><strong id="crumb-title">Visão geral</strong></div>
+        <div class="topbar-actions">
+          <span id="api-pill" class="api-pill"><i></i> Conectando…</span>
+          <button id="theme" class="icon-button" title="Alternar tema" aria-label="Alternar tema">◐</button>
+          <span id="admin-avatar" class="avatar">AD</span>
+          <span class="user-profile"><span id="admin-name">Administrador</span><small id="admin-email">Sessão autenticada</small></span>
+          <button id="logout" class="logout-button" type="button">Sair</button>
+        </div>
+      </header>
+
+      <section id="content" class="page-content" aria-live="polite"></section>
+
+      <footer class="footer">
+        <span>© 2026 DeliveryPro</span>
+        <span>Dados fornecidos pela API FastAPI do projeto</span>
+        <span>v1.0</span>
+      </footer>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="toasts" class="toast-region" aria-live="polite"></div>
+  </body>
+</html>

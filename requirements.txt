@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pytest
+httpx
+requests
+streamlit
+python-dotenv
+pydantic[email]
+pwdlib[argon2]
+PyJWT>=2.8,<3

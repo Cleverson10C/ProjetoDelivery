@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8fafc">
+    <meta name="description" content="Acesse ou crie sua conta de administrador no DeliveryPro">
+    <title>Entrar · DeliveryPro</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="login.js" defer></script>
+  </head>
+  <body class="auth-page">
+    <button id="auth-theme" class="icon-button auth-theme" type="button" title="Alternar tema" aria-label="Alternar tema">◐</button>
+    <main class="auth-shell">
+      <a class="auth-brand" href="login.html" aria-label="DeliveryPro">
+        <span class="brand-mark">D</span>
+        <span class="brand-word">delivery<strong>pro</strong><small>OPERAÇÕES</small></span>
+      </a>
+
+      <section class="auth-card">
+        <div class="auth-heading">
+          <div class="eyebrow">DELIVERYPRO · OPERAÇÕES</div>
+          <h1 id="auth-title">Acesse sua conta</h1>
+          <p id="auth-description">Entre para continuar gerenciando sua operação.</p>
+        </div>
+
+        <div class="auth-switch" role="tablist" aria-label="Acesso à conta">
+          <button id="show-login" class="active" type="button" role="tab" aria-selected="true">Entrar</button>
+          <button id="show-register" type="button" role="tab" aria-selected="false">Criar conta</button>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <label class="auth-field">E-mail
+            <input name="email" type="email" autocomplete="username" required>
+          </label>
+          <label class="auth-field">Senha
+            <input name="senha" type="password" autocomplete="current-password" required>
+          </label>
+          <button class="button button-primary auth-submit" type="submit">Entrar</button>
+        </form>
+
+        <form id="register-form" class="auth-form" hidden>
+          <label class="auth-field">Nome
+            <input name="nome" type="text" autocomplete="name" minlength="1" required>
+          </label>
+          <label class="auth-field">E-mail
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label class="auth-field">Senha
+            <input name="senha" type="password" autocomplete="new-password" minlength="6" required>
+          </label>
+          <label class="auth-field">Confirme a senha
+            <input name="confirmar-senha" type="password" autocomplete="new-password" minlength="6" required>
+          </label>
+          <button class="button button-primary auth-submit" type="submit">Criar conta e entrar</button>
+        </form>
+
+        <p id="auth-message" class="auth-message" role="status" aria-live="polite" hidden></p>
+      </section>
+      <p class="auth-footer">© 2026 DeliveryPro · Acesso seguro ao painel</p>
+    </main>
+  </body>
+</html>
