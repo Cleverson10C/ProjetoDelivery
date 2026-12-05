@@ -8,6 +8,7 @@ from uuid import uuid4
 
 from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from app.config import DEBUG, LOG_LEVEL
 from app.database import Base, engine
@@ -86,7 +87,7 @@ app.add_middleware(
 
 @app.get("/")
 def root():
-    return {"message": "Bem-vindo à API da Lanchonete Delivery"}
+    return RedirectResponse(url="/frontend/login.html")
 
 # Incluir rotas
 app.include_router(admins_router)
