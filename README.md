@@ -1,5 +1,10 @@
 # 🛵 DeliveryPro
 
+<p align="center">
+  <a href="docs/images/delivery.webp"><img src="docs/images/delivery.webp" alt="Interface administrativa do DeliveryPro" width="47%"></a>
+  <a href="docs/images/delivery-pedidos.webp"><img src="docs/images/delivery-pedidos.webp" alt="Lista de pedidos do DeliveryPro com dados de exemplo" width="47%"></a>
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A52A2A?style=for-the-badge&logo=sqlalchemy&logoColor=white)
