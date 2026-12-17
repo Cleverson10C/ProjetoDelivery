@@ -71,11 +71,29 @@ O nível padrão é `INFO`. Para ajustar, defina `LOG_LEVEL` no `.env`, por exem
 
 ## 🗂️ Estrutura do projeto
 
-- `app/main.py`: criação da aplicação, ciclo de vida, CORS, arquivos estáticos e logs HTTP.
-- `app/routes/`: autenticação e operações dos recursos da API.
-- `app/models.py` e `app/schemas.py`: modelos SQLAlchemy e validação Pydantic.
-- `app/tests/`: testes pytest da API.
-- `frontend/`: interface administrativa estática, sem etapa de build.
+```text
+ProjetoDelivery/
+├── .env.example           # Modelo das variáveis de ambiente
+├── app/                   # Backend FastAPI para a operação de delivery
+│   ├── main.py            # Inicialização da API, arquivos estáticos e logs HTTP
+│   ├── config.py          # Configuração do ambiente e da aplicação
+│   ├── database.py        # Conexão e sessão do SQLAlchemy
+│   ├── models.py          # Modelos que representam os registros no banco
+│   ├── schemas.py         # Validação dos dados com Pydantic
+│   ├── routes/            # Rotas de login, clientes, produtos, pedidos, entregas e entregadores
+│   └── tests/             # Testes da API executados com pytest
+├── frontend/              # Interface administrativa sem etapa de compilação
+│   ├── index.html         # Página principal do painel
+│   ├── app.js             # Dashboard e chamadas às rotas da API
+│   ├── login.html         # Interface de cadastro e login
+│   ├── login.js           # Comunicação com a API para autenticação
+│   └── styles.css         # Estilos e responsividade do painel
+├── docs/                  # Arquivos de apoio à documentação
+│   └── images/            # Capturas do painel e da lista de pedidos
+├── INTEGRACAO_OPENAPI.md  # Guia das rotas e dos campos de integração
+├── requirements.txt       # Dependências Python
+└── README.md              # Documentação do projeto
+```
 
 ## 👨‍💻 Desenvolvedor
 
