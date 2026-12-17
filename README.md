@@ -13,7 +13,18 @@
 
 ## 📋 Sobre o projeto
 
-API de gestão de delivery feita com FastAPI, SQLAlchemy e SQLite/MySQL, com interface administrativa em HTML, CSS e JavaScript.
+O **DeliveryPro** é um sistema web para a gestão interna de operações de delivery. Ele reúne o cadastro de clientes, produtos e entregadores em um painel administrativo, onde a equipe pode registrar pedidos, organizar as saídas para entrega e acompanhar o andamento da operação.
+
+### Como funciona na prática
+
+1. **Prepare os cadastros.** Registre clientes com seus dados de contato e endereço, adicione produtos com preço e disponibilidade e cadastre os entregadores.
+2. **Registre o pedido.** Selecione um cliente, adicione os produtos e informe as quantidades. A API verifica se os produtos estão disponíveis, grava o preço unitário de cada item e calcula o valor total. O pedido pode ser marcado como pendente, confirmado, entregue ou cancelado.
+3. **Organize a entrega.** Vincule o pedido a um entregador e informe o endereço de destino. A equipe pode atualizar o status da entrega e o sistema registra a data quando ela é marcada como entregue.
+4. **Acompanhe a operação.** O painel mostra os pedidos recentes, a distribuição dos pedidos por status e o total de entregas concluídas. As listas permitem pesquisar registros e aplicar filtros de acordo com o módulo.
+
+### Como o sistema é construído
+
+O painel usa **HTML, CSS e JavaScript** e consome uma **API REST em Python com FastAPI**. As operações do painel exigem autenticação de administrador com token JWT. O Pydantic valida os dados recebidos e o SQLAlchemy cuida da persistência em um banco **SQLite** ou **MySQL**. A documentação interativa fica disponível no Swagger em `/docs`, e o [guia de integração](INTEGRACAO_OPENAPI.md) detalha as rotas e os campos da API.
 
 ## 🚀 Como executar no Windows
 
